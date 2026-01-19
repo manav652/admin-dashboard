@@ -16,3 +16,11 @@ I made a simple admin dashboard.
 CSS grid is used for layout.
 CSS variables are used for theme.
 JavaScript is used to toggle and save theme.
+
+Learning Outcomes:
+- Understood basic structure of an admin dashboard.
+- Learned how to create a grid based layout using CSS Grid.
+- Learned how to implement dark and light mode toggle.
+- Understood the use of CSS variables for theme management.
+- Learned how to store user preferences using localStorage.
+- Gained basic experience of hosting a project using GitHub and Netlify.
